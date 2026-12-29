@@ -107,3 +107,7 @@ larger batch size uses it better. Treat that as a guess.)
 
 Built following Karpathy's ["Let's build GPT"](https://karpathy.ai/zero-to-hero.html) and the
 khaliladib11 "3 hard AI projects" guide.
+
+---
+
+Part of a series of three hard AI projects: [01 · LLM from scratch](https://github.com/isamkhan1809/01-llm-from-scratch) · [02 · AI code reviewer](https://github.com/isamkhan1809/02-ai-code-reviewer) · [03 · real-time voice agent](https://github.com/isamkhan1809/03-voice-agent)
