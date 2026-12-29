@@ -1,0 +1,19 @@
+device=mps  chat train tokens=8,857,711  val tokens=180,332
+step     0 | train 4.9903 | val 5.0180 | 0.2 min
+step   100 | train 2.9207 | val 2.8923 | 1.6 min
+step   200 | train 2.6507 | val 2.6647 | 2.8 min
+step   300 | train 2.5289 | val 2.5452 | 4.1 min
+step   400 | train 2.4305 | val 2.4415 | 5.3 min
+step   500 | train 2.3735 | val 2.4107 | 6.6 min
+step   600 | train 2.3104 | val 2.3581 | 7.8 min
+step   700 | train 2.2440 | val 2.3148 | 9.1 min
+step   800 | train 2.2230 | val 2.2847 | 10.4 min
+step   900 | train 2.1809 | val 2.2675 | 11.6 min
+step  1000 | train 2.1613 | val 2.2409 | 12.8 min
+step  1100 | train 2.1341 | val 2.2168 | 14.0 min
+step  1200 | train 2.1263 | val 2.2027 | 15.3 min
+step  1300 | train 2.1252 | val 2.1924 | 16.4 min
+step  1400 | train 2.0950 | val 2.1753 | 17.6 min
+step  1500 | train 2.0954 | val 2.1782 | 18.8 min
+done in 18.8 min -> out/chat.pt
+loss.png  (1.49 h, $0.008)

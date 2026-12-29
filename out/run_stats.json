@@ -1,0 +1,39 @@
+{
+  "pretrain": {
+    "device": "mps",
+    "machine": "arm64",
+    "processor": "arm",
+    "params": 12199680,
+    "steps": 6000,
+    "batch_size": 32,
+    "block_size": 256,
+    "tokens_seen": 49152000,
+    "wall_seconds": 4234.7,
+    "final_train_loss": 1.7477645874023438,
+    "final_val_loss": 1.7962424755096436,
+    "config": {
+      "device": "auto",
+      "n_layer": 6,
+      "n_head": 6,
+      "d_model": 384,
+      "block_size": 256,
+      "dropout": 0.0,
+      "batch_size": 32,
+      "max_steps": 6000,
+      "lr": 0.001,
+      "warmup": 200,
+      "eval_every": 250,
+      "eval_iters": 40,
+      "seed": 1337
+    }
+  },
+  "finetune": {
+    "device": "mps",
+    "steps": 1500,
+    "batch_size": 32,
+    "tokens_seen": 12288000,
+    "wall_seconds": 1126.8,
+    "final_train_loss": 2.095432996749878,
+    "final_val_loss": 2.178208112716675
+  }
+}

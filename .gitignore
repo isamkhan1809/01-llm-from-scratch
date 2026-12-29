@@ -1,0 +1,7 @@
+data/*
+!data/tokenizer.json
+out/*.pt
+__pycache__/
+.venv/
+.DS_Store
+.env

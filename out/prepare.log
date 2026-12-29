@@ -1,0 +1,5 @@
+229,522 train stories, 21,990 val stories, 55,163 train chats, 1,125 val chats
+training BPE (vocab 4096) on 8.4M chars
+tokenizer trained in 2s, vocab 4096
+  'Once upon a time, there was a little girl named Lily.' -> 13 tokens
+tokens: train 52,564,009  val 4,851,423  chat_train 8,857,711  chat_val 180,332  (17s)

@@ -1,0 +1,30 @@
+device=mps  params=12.20M  train tokens=52,564,009  tokens/step=8,192  total=49M
+step     0 | train 8.3859 | val 8.3861 | 0.2 min
+step   250 | train 3.5720 | val 3.5985 | 2.4 min
+step   500 | train 2.9739 | val 2.9775 | 4.9 min
+step   750 | train 2.6726 | val 2.6812 | 7.6 min
+step  1000 | train 2.4976 | val 2.5153 | 13.0 min
+step  1250 | train 2.3723 | val 2.3725 | 18.5 min
+step  1500 | train 2.3095 | val 2.3215 | 21.3 min
+step  1750 | train 2.2327 | val 2.2432 | 24.1 min
+step  2000 | train 2.1957 | val 2.2020 | 26.9 min
+step  2250 | train 2.1169 | val 2.1328 | 29.7 min
+step  2500 | train 2.0679 | val 2.1059 | 32.4 min
+step  2750 | train 2.0466 | val 2.0624 | 35.0 min
+step  3000 | train 2.0062 | val 2.0415 | 37.8 min
+step  3250 | train 1.9872 | val 2.0022 | 40.4 min
+step  3500 | train 1.9521 | val 1.9801 | 43.1 min
+step  3750 | train 1.9026 | val 1.9489 | 45.8 min
+step  4000 | train 1.8795 | val 1.9241 | 48.5 min
+step  4250 | train 1.8568 | val 1.9006 | 51.2 min
+step  4500 | train 1.8502 | val 1.8594 | 54.0 min
+step  4750 | train 1.8164 | val 1.8418 | 56.6 min
+step  5000 | train 1.8107 | val 1.8540 | 59.6 min
+step  5250 | train 1.7978 | val 1.8272 | 62.5 min
+step  5500 | train 1.7666 | val 1.8052 | 65.3 min
+step  5750 | train 1.7876 | val 1.8139 | 67.9 min
+step  6000 | train 1.7478 | val 1.7962 | 70.6 min
+done in 70.6 min -> out/pretrain.pt
+Once upon a time, there was a little girl named Lily. She loved to collect pretty things. One day, her mommy said, "Lily, we are going to the grocery now." 
+Lily was so excited to get to work. She put on her favorite dress that looked like a picture of a flower. She put on her favorite vek and put on her favorite dress. 
+When they got to the grocery store, Lily was amazed by all the things she saw. She saw a big jar of apples and asked her mommy if she could have some. Her mommy said yes,

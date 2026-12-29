@@ -1,0 +1,21 @@
+you: Hi! How are you today?
+bot: I am feeling happy too, thank you for asking. What is your day going. I am having a great day. It is great to hear. What a nice day it is outside.
+
+you: What is your favorite food?
+bot: I am enjoying fruit like chocolate, it is a great choice.
+
+you: Can you tell me about the ocean?
+bot: Yes, I read about it too, and it always brings me happiness.
+
+you: I feel sad today.
+bot: I wish I had a picnic with my family.
+
+you: What should I do this weekend?
+bot: Maybe you could bring some snacks for a sweet snack.
+
+you: Do you like dogs?
+bot: Yes, I enjoy dogs and play, sometimes they do not leave a nice sight.
+
+you: Why?
+bot: Blackers are often careful, especially when they can cause big problems.
+
