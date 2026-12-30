@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=9333EA&center=true&vCenter=true&multiline=true&repeat=true&width=720&height=120&lines=A+12M-parameter+GPT+built+from+nothing+but+PyTorch;Own+BPE+tokenizer+%E2%80%A2+own+transformer+%E2%80%A2+own+training+loop;Pretrained+on+TinyStories%2C+fine-tuned+to+chat;1.49+GPU+hours+on+a+MacBook+Air+M3+%E2%80%A2+%E2%89%88+%240.01" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=9333EA&center=true&vCenter=true&multiline=true&repeat=true&width=860&height=120&lines=A+12M-parameter+GPT+built+from+nothing+but+PyTorch;Own+BPE+tokenizer+%E2%80%A2+own+transformer+%E2%80%A2+own+training+loop;Pretrained+on+TinyStories%2C+fine-tuned+to+chat;1.49+GPU+hours+on+a+MacBook+Air+M3+%E2%80%A2+%E2%89%88+%240.01" alt="Typing SVG" />
 </p>
 
 <p align="center">
